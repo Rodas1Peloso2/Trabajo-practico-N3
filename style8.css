@@ -1,0 +1,69 @@
+h1 {
+  color: darkblue;
+}
+
+h2 {
+  color: darkviolet;
+}
+
+h3 {
+  color: purple;
+}
+
+p {
+    color: black;
+}
+
+body {
+    background-color: white;
+}
+
+.fotos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.imagen {
+  width: 300px;
+  text-align: center;
+}
+
+.imagen img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.imagen img:hover {
+  transform: scale(1.05);
+}
+
+.imagen p {
+  margin-top: 10px;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+  font-family: Arial, sans-serif;
+}
+
+.enlace {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.enlace a {
+  color: darkviolet;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.enlace a:hover {
+  text-decoration: underline;
+}
